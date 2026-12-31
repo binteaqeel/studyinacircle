@@ -1,0 +1,9 @@
+# Protect sensitive config and environment files from direct browser access
+<FilesMatch "^(\.env|\.env\.example|config\.php|database\.sql)$">
+  Require all denied
+</FilesMatch>
+
+# Forward Authorization header to PHP on Apache
+RewriteEngine On
+RewriteCond %{HTTP:Authorization} ^(.*)
+RewriteRule .* - [e=HTTP_AUTHORIZATION:%1]
