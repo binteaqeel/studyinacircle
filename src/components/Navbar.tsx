@@ -99,13 +99,13 @@ export function Navbar({
 
         {/* Right Zone */}
         {isMinimalHeader ? (
-          <span className="text-[13px] font-medium text-[#646E66] whitespace-nowrap shrink-0">
-            Northbridge University
+          <span className="text-[12px] sm:text-[13px] font-medium text-[#646E66] text-right leading-tight max-w-[210px] sm:max-w-none shrink-0">
+            Karachi Institute of Economics and Technology
           </span>
         ) : (
-          <div className="flex items-center gap-6 shrink-0">
-            <span className="hidden sm:inline text-[13px] text-[#646E66] whitespace-nowrap">
-              Northbridge University
+          <div className="flex items-center gap-5 shrink-0">
+            <span className="hidden lg:inline text-[12.5px] text-[#646E66] whitespace-nowrap">
+              Karachi Institute of Economics and Technology
             </span>
 
             <div className="relative" ref={menuRef}>

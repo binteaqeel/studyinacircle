@@ -117,7 +117,7 @@ export function AuthScreen({
                 <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#236342] to-[#16422B]">
                   <BookOpen className="w-10 h-10 text-[#DCE9C6] mb-3" />
                   <p className="font-editorial text-lg text-white">
-                    Northbridge University Library
+                    Karachi Institute of Economics and Technology Library
                   </p>
                   <p className="text-xs text-[#C9DEC9] mt-1">
                     Collaborative campus study spaces

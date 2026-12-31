@@ -485,7 +485,7 @@ export function createApiApp(): express.Express {
         fullName,
         email,
         passwordHash: hashPassword(password),
-        university: 'Northbridge University',
+        university: 'Karachi Institute of Economics and Technology',
         year: '1st year',
         major: '',
         semester: 'Semester 1',

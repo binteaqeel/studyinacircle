@@ -29,7 +29,7 @@ CREATE TABLE `users` (
   `full_name` VARCHAR(120) NOT NULL,
   `email` VARCHAR(160) NOT NULL,
   `password_hash` VARCHAR(255) NOT NULL,
-  `university` VARCHAR(160) NOT NULL DEFAULT 'Northbridge University',
+  `university` VARCHAR(160) NOT NULL DEFAULT 'Karachi Institute of Economics and Technology',
   `year_label` VARCHAR(40) NOT NULL DEFAULT '2nd year',
   `major` VARCHAR(120) NOT NULL DEFAULT 'Computer Science',
   `semester` VARCHAR(40) NOT NULL DEFAULT 'Semester 3',
